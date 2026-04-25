@@ -1,0 +1,25 @@
+
+# Online IDE - Code Editor, Compiler, Interpreter
+
+menor_id=0
+maior_id=0
+n=int(input("quantas pessoas tem na fila"))
+while n > 0:
+  idade=int(input("digite sua idade"))
+  acomp=input("está acompanhado por alguem de maior? (s ou n)")
+  acomp= acomp =="s"
+      
+  if idade > 16:
+    print("pode passar")
+    maior_id+=1
+  elif idade <= 16 and acomp:
+    print("pode passar")
+    menor_id+=1
+  else:
+    print("nao pode passar")
+  n-=1
+
+total= menor_id + maior_id
+print("maiores de idade", maior_id)
+print("menor de idade acompanhado", menor_id)
+print("total de pessoas são:", total)
