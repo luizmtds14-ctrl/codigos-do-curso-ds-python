@@ -1,0 +1,18 @@
+fila=int(input("quantas pessoas tem na fila?"))
+maiores_id=0
+menores_id=0
+while fila>0:
+    idade=int(input("qual é sua idade meu nobre?"))
+    if idade>=18:
+        print(" pode passar meu nobre")
+        maiores_id+=1
+    else:
+        print("vai passar nao menor")
+        menores_id+=1
+    fila-=1
+print("passaram", maiores_id, "maiores de idade")
+print("foram barrada",menores_id, "menores de idade")
+
+        
+        
+        
